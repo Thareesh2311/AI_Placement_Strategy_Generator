@@ -1,7 +1,24 @@
+# Dependencies
 node_modules/
+
+# Build output
 dist/
+build/
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# Uploaded files
 uploads/
+
+# Logs
 *.log
+
+# Hosting configuration
+.vercel/
+
+# System files
+.DS_Store
+Thumbs.db

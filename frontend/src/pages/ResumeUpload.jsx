@@ -78,6 +78,14 @@ export default function ResumeUpload() {
         <span className="eyebrow">STEP 1</span>
         <h1>Upload your resume</h1>
         <p>Use a text-based PDF or DOCX, up to 5 MB.</p>
+        <p>
+        Your resume is processed to identify skills.
+        Extracted text is stored in your browser session.
+        Skill analysis and generated strategies are saved
+        in our database. Relevant skill information is
+        sent to our AI provider. Avoid uploading documents
+        containing sensitive personal information.
+      </p>
       </header>
 
       <section className="panel">
